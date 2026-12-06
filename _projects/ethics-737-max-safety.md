@@ -1,10 +1,10 @@
 ---
 layout: project
 title: MAE 4300 Ethics of the Boeing 737 MAX
-description: A holistic ethical analysis of the 737 MAX crashes using the Luegenbiehl framework and the ASME Code of Ethics
-technologies: [Engineering Ethics, ASME Code of Ethics, Luegenbiehl Framework]
-image: /assets/images/plane.png
-imagealt: Passenger airplane
+description: A holistic ethical analysis of the 737 MAX crashes
+technologies: [Engineering Ethics, ASME Code of Ethics]
+image: /assets/images/737-max-wreckage.jpg
+imagealt: Investigators examining wreckage at the Ethiopian Airlines Flight 302 crash site
 ---
 
 ## Background
